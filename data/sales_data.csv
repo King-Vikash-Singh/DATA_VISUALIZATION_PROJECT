@@ -1,0 +1,301 @@
+Order_ID,Date,Region,Category,Product,Quantity,Discount,Sales,Profit
+1,2025-11-24,North,Technology,Keyboard,4,0.05,673.41,119.52
+2,2025-10-30,West,Technology,Laptop,2,0.05,485.33,104.36
+3,2025-12-26,West,Technology,Mouse,10,0.1,6659.29,1255.88
+4,2025-06-24,East,Technology,Monitor,6,0.0,827.44,176.1
+5,2025-01-23,West,Office Supplies,Notebook,7,0.0,662.8,178.67
+6,2025-10-23,South,Office Supplies,Notebook,1,0.05,122.57,30.41
+7,2025-07-14,East,Furniture,Bookshelf,3,0.1,1337.87,248.01
+8,2025-02-06,South,Office Supplies,Pen Set,3,0.15,249.39,33.67
+9,2025-12-17,East,Technology,Monitor,1,0.1,357.28,57.09
+10,2025-06-11,South,Office Supplies,Stapler,7,0.15,672.49,88.15
+11,2025-10-27,West,Office Supplies,Stapler,6,0.05,436.39,97.65
+12,2025-02-26,South,Office Supplies,Pen Set,7,0.2,836.85,89.05
+13,2025-10-11,North,Office Supplies,Notebook,9,0.1,385.22,26.89
+14,2025-01-02,East,Office Supplies,Pen Set,9,0.0,878.83,188.05
+15,2025-03-20,East,Technology,Printer,9,0.0,5068.02,810.15
+16,2025-06-07,South,Technology,Monitor,10,0.0,1319.49,326.35
+17,2025-03-06,South,Office Supplies,Stapler,9,0.05,567.34,59.06
+18,2025-10-04,South,Office Supplies,File Folder,7,0.1,142.04,11.99
+19,2025-06-23,North,Office Supplies,Calculator,4,0.2,308.83,12.47
+20,2025-01-17,East,Technology,Printer,4,0.1,2238.99,539.18
+21,2025-10-20,West,Technology,Mouse,7,0.05,925.9,136.98
+22,2025-01-28,North,Technology,Mouse,6,0.0,1613.23,278.79
+23,2025-05-23,West,Technology,Laptop,8,0.2,910.36,-6.15
+24,2025-02-17,South,Technology,Mouse,8,0.15,1628.92,156.17
+25,2025-07-19,East,Furniture,Bookshelf,7,0.2,2137.72,81.01
+26,2025-01-30,North,Office Supplies,File Folder,1,0.0,128.64,14.75
+27,2025-09-18,North,Technology,Laptop,10,0.0,6271.79,1730.16
+28,2025-05-07,North,Office Supplies,Notebook,7,0.2,239.74,32.93
+29,2025-06-10,South,Furniture,Table,3,0.1,1771.18,65.62
+30,2025-11-15,North,Technology,Printer,4,0.2,904.86,165.99
+31,2025-07-09,East,Technology,Mouse,9,0.1,4647.86,170.67
+32,2025-10-11,East,Office Supplies,Notebook,3,0.1,230.09,21.84
+33,2025-11-06,South,Office Supplies,File Folder,4,0.1,492.06,22.72
+34,2025-11-21,West,Furniture,Chair,1,0.1,427.51,84.68
+35,2025-10-10,West,Office Supplies,Notebook,2,0.0,53.23,4.68
+36,2025-07-09,South,Furniture,Desk,1,0.1,592.66,25.94
+37,2025-07-03,South,Office Supplies,Pen Set,2,0.1,115.06,19.74
+38,2025-03-21,South,Technology,Monitor,7,0.0,1474.64,251.54
+39,2025-12-09,South,Furniture,Desk,2,0.15,1040.96,200.02
+40,2025-08-24,East,Furniture,Desk,4,0.0,1308.2,124.64
+41,2025-05-23,East,Office Supplies,Calculator,7,0.2,740.16,35.13
+42,2025-10-25,East,Technology,Laptop,10,0.15,2978.21,682.11
+43,2025-03-01,West,Office Supplies,Pen Set,5,0.0,696.04,138.14
+44,2025-12-10,South,Furniture,Table,2,0.1,884.34,206.06
+45,2025-09-17,East,Office Supplies,Stapler,6,0.15,167.37,26.58
+46,2025-07-14,South,Office Supplies,Calculator,5,0.15,198.06,21.21
+47,2025-10-24,East,Furniture,Table,8,0.05,4348.08,954.02
+48,2025-12-04,North,Furniture,Cabinet,10,0.1,6032.16,623.08
+49,2025-04-12,South,Technology,Laptop,4,0.15,1949.8,404.49
+50,2025-10-22,South,Office Supplies,Stapler,8,0.15,39.47,7.01
+51,2025-02-24,West,Technology,Monitor,9,0.15,781.7,88.27
+52,2025-08-26,East,Furniture,Cabinet,9,0.15,3210.56,565.39
+53,2025-09-01,West,Furniture,Desk,5,0.2,913.33,134.24
+54,2025-05-01,East,Furniture,Bookshelf,9,0.0,2010.44,473.28
+55,2025-02-02,West,Furniture,Bookshelf,9,0.15,1593.02,337.03
+56,2025-10-27,North,Office Supplies,Stapler,8,0.0,492.38,135.98
+57,2025-08-03,South,Furniture,Desk,5,0.15,1364.64,256.68
+58,2025-03-26,West,Technology,Printer,9,0.0,7396.38,728.31
+59,2025-08-08,South,Furniture,Desk,1,0.1,190.11,38.49
+60,2025-07-14,East,Furniture,Bookshelf,2,0.15,704.55,63.05
+61,2025-11-29,North,Office Supplies,Notebook,1,0.05,25.74,2.19
+62,2025-12-09,North,Office Supplies,Pen Set,8,0.1,669.97,133.69
+63,2025-02-28,South,Furniture,Chair,10,0.0,4369.94,710.41
+64,2025-04-12,North,Office Supplies,Pen Set,2,0.1,40.6,10.21
+65,2025-01-22,East,Office Supplies,Stapler,6,0.0,769.13,200.68
+66,2025-02-24,West,Furniture,Table,3,0.15,1028.88,152.27
+67,2025-10-03,West,Furniture,Table,10,0.1,2089.86,201.39
+68,2025-08-19,South,Furniture,Cabinet,10,0.15,3285.0,393.41
+69,2025-07-01,East,Furniture,Bookshelf,10,0.1,3602.78,317.4
+70,2025-07-28,West,Office Supplies,Pen Set,8,0.15,324.12,32.89
+71,2025-05-05,East,Office Supplies,Calculator,6,0.15,762.51,101.86
+72,2025-06-30,West,Furniture,Bookshelf,5,0.05,947.16,166.12
+73,2025-12-20,South,Technology,Monitor,8,0.1,4814.29,468.24
+74,2025-02-21,South,Furniture,Desk,6,0.05,2958.14,199.71
+75,2025-01-28,East,Office Supplies,Pen Set,8,0.0,584.5,103.4
+76,2025-04-05,North,Furniture,Table,2,0.0,251.86,23.12
+77,2025-03-18,East,Technology,Monitor,2,0.2,1123.41,44.54
+78,2025-09-25,West,Furniture,Table,5,0.2,1077.34,133.72
+79,2025-02-20,South,Office Supplies,Pen Set,5,0.0,79.42,6.4
+80,2025-08-19,West,Furniture,Chair,4,0.1,1857.07,345.83
+81,2025-05-16,South,Furniture,Chair,9,0.05,5499.49,402.62
+82,2025-03-26,East,Office Supplies,Calculator,5,0.15,452.46,99.49
+83,2025-09-14,West,Furniture,Chair,10,0.0,5354.11,458.8
+84,2025-04-28,North,Office Supplies,File Folder,10,0.0,802.5,142.28
+85,2025-05-23,South,Office Supplies,Stapler,8,0.0,412.43,42.49
+86,2025-03-24,East,Furniture,Table,5,0.15,1789.5,146.19
+87,2025-06-15,North,Furniture,Cabinet,1,0.2,90.89,11.54
+88,2025-09-13,West,Technology,Monitor,5,0.2,680.2,65.73
+89,2025-01-15,South,Office Supplies,Pen Set,5,0.2,150.33,26.32
+90,2025-02-28,West,Technology,Monitor,8,0.1,3509.66,879.71
+91,2025-05-05,West,Office Supplies,Pen Set,7,0.05,881.14,218.16
+92,2025-05-22,West,Furniture,Cabinet,5,0.0,1325.52,397.34
+93,2025-09-08,South,Furniture,Cabinet,8,0.1,3981.46,956.46
+94,2025-04-07,South,Office Supplies,Stapler,4,0.15,364.68,69.66
+95,2025-07-17,South,Furniture,Chair,3,0.2,686.01,120.68
+96,2025-02-21,West,Technology,Monitor,7,0.05,816.99,159.0
+97,2025-07-23,North,Furniture,Cabinet,7,0.1,3970.34,611.53
+98,2025-11-13,North,Technology,Keyboard,4,0.0,1698.14,461.84
+99,2025-08-16,South,Office Supplies,File Folder,1,0.0,56.98,9.96
+100,2025-05-06,West,Office Supplies,Pen Set,3,0.05,270.35,29.87
+101,2025-10-26,South,Technology,Mouse,5,0.15,1166.52,245.86
+102,2025-12-13,South,Technology,Mouse,6,0.2,1494.19,135.23
+103,2025-06-04,South,Furniture,Table,2,0.05,574.85,121.49
+104,2025-01-12,West,Furniture,Chair,10,0.0,5420.07,1510.28
+105,2025-04-28,East,Technology,Monitor,10,0.1,5663.9,1242.85
+106,2025-11-18,North,Office Supplies,Notebook,5,0.15,102.23,21.74
+107,2025-06-17,West,Technology,Monitor,3,0.2,1910.94,95.46
+108,2025-03-26,East,Furniture,Bookshelf,6,0.0,760.11,98.54
+109,2025-12-13,West,Office Supplies,File Folder,2,0.15,120.6,19.36
+110,2025-12-11,East,Office Supplies,Stapler,6,0.0,569.01,163.59
+111,2025-06-17,South,Office Supplies,Notebook,8,0.1,83.34,3.6
+112,2025-09-10,North,Technology,Monitor,9,0.05,3304.25,696.29
+113,2025-10-04,West,Office Supplies,Pen Set,7,0.0,988.14,139.86
+114,2025-12-20,East,Technology,Mouse,8,0.05,5917.19,1049.01
+115,2025-11-27,East,Technology,Mouse,5,0.05,4148.15,322.18
+116,2025-04-19,North,Technology,Keyboard,4,0.05,2740.03,491.63
+117,2025-10-28,South,Technology,Keyboard,3,0.2,149.72,2.78
+118,2025-05-09,South,Technology,Laptop,3,0.0,1082.77,90.38
+119,2025-05-16,North,Technology,Mouse,9,0.0,6177.23,1191.66
+120,2025-02-25,West,Office Supplies,Pen Set,10,0.0,1005.41,147.15
+121,2025-11-26,North,Technology,Mouse,7,0.15,3786.12,108.54
+122,2025-02-11,East,Office Supplies,Pen Set,2,0.05,160.57,20.72
+123,2025-11-02,East,Furniture,Cabinet,10,0.15,4378.38,681.72
+124,2025-10-10,South,Furniture,Table,4,0.15,1227.98,41.04
+125,2025-08-07,East,Office Supplies,File Folder,6,0.05,103.9,7.93
+126,2025-08-10,North,Office Supplies,File Folder,3,0.2,207.47,28.51
+127,2025-07-30,East,Office Supplies,Stapler,1,0.1,79.92,6.54
+128,2025-12-03,West,Technology,Laptop,6,0.2,1770.01,296.63
+129,2025-10-15,North,Office Supplies,File Folder,1,0.05,131.69,17.74
+130,2025-04-03,South,Office Supplies,Stapler,2,0.05,34.78,6.06
+131,2025-07-12,West,Furniture,Bookshelf,3,0.1,759.02,126.13
+132,2025-01-27,South,Technology,Printer,1,0.0,288.57,51.15
+133,2025-05-20,South,Office Supplies,Notebook,6,0.15,464.12,59.6
+134,2025-06-07,North,Technology,Mouse,10,0.0,664.57,73.23
+135,2025-05-11,East,Furniture,Chair,1,0.15,160.59,26.87
+136,2025-09-14,East,Technology,Mouse,1,0.15,64.38,8.96
+137,2025-10-21,West,Office Supplies,Stapler,5,0.0,149.61,43.16
+138,2025-08-24,East,Technology,Mouse,2,0.05,809.34,201.54
+139,2025-06-23,South,Furniture,Desk,2,0.2,654.36,105.2
+140,2025-06-29,South,Technology,Laptop,3,0.1,609.41,109.21
+141,2025-04-01,West,Furniture,Cabinet,10,0.15,5328.39,1223.06
+142,2025-06-15,East,Technology,Mouse,2,0.15,733.47,18.23
+143,2025-09-17,North,Furniture,Table,8,0.0,4765.22,1287.25
+144,2025-02-16,West,Furniture,Cabinet,9,0.0,5238.77,789.67
+145,2025-09-01,South,Technology,Mouse,2,0.1,1593.37,69.49
+146,2025-12-29,West,Furniture,Cabinet,9,0.2,2240.41,179.07
+147,2025-06-23,North,Office Supplies,File Folder,2,0.1,83.16,16.15
+148,2025-12-03,South,Furniture,Chair,10,0.05,2587.26,525.65
+149,2025-03-08,North,Furniture,Cabinet,7,0.1,3121.47,616.59
+150,2025-12-17,North,Office Supplies,Stapler,9,0.1,1157.65,127.55
+151,2025-09-06,South,Technology,Monitor,3,0.0,925.4,183.92
+152,2025-09-27,North,Office Supplies,File Folder,10,0.05,296.62,62.27
+153,2025-11-16,South,Office Supplies,Stapler,1,0.15,123.75,18.17
+154,2025-08-18,South,Office Supplies,Pen Set,5,0.15,439.26,60.61
+155,2025-08-14,West,Furniture,Table,9,0.2,1299.43,159.86
+156,2025-05-09,North,Office Supplies,Stapler,6,0.2,383.07,6.68
+157,2025-02-12,South,Furniture,Table,9,0.05,1170.17,277.53
+158,2025-06-28,North,Furniture,Chair,7,0.2,1788.77,70.47
+159,2025-06-13,North,Office Supplies,File Folder,3,0.05,209.49,50.35
+160,2025-12-28,West,Furniture,Cabinet,1,0.0,213.71,61.3
+161,2025-11-08,West,Technology,Keyboard,4,0.1,584.47,100.54
+162,2025-02-02,North,Furniture,Cabinet,9,0.0,3928.76,566.06
+163,2025-01-01,East,Technology,Printer,7,0.05,4110.18,297.53
+164,2025-09-27,North,Furniture,Table,1,0.15,201.67,37.51
+165,2025-06-26,South,Office Supplies,Notebook,10,0.1,486.8,85.88
+166,2025-12-17,West,Office Supplies,Stapler,3,0.05,203.39,24.83
+167,2025-01-23,South,Technology,Keyboard,5,0.2,1578.03,-3.07
+168,2025-11-28,South,Furniture,Bookshelf,1,0.1,518.03,63.72
+169,2025-08-14,West,Furniture,Desk,8,0.15,3905.38,119.8
+170,2025-08-06,North,Furniture,Cabinet,3,0.2,344.67,18.97
+171,2025-08-17,West,Technology,Mouse,6,0.15,487.45,113.13
+172,2025-05-21,North,Technology,Mouse,6,0.2,3518.02,75.33
+173,2025-11-08,West,Technology,Monitor,2,0.05,1356.51,247.28
+174,2025-11-06,South,Office Supplies,Stapler,6,0.1,134.82,15.6
+175,2025-06-10,East,Technology,Laptop,1,0.05,455.24,52.39
+176,2025-05-14,West,Technology,Printer,5,0.15,969.64,48.95
+177,2025-08-16,North,Office Supplies,File Folder,6,0.0,290.96,33.36
+178,2025-12-30,South,Furniture,Cabinet,4,0.0,2284.32,431.02
+179,2025-07-04,East,Furniture,Cabinet,3,0.2,289.83,42.82
+180,2025-09-03,West,Furniture,Cabinet,2,0.05,908.67,188.21
+181,2025-06-26,South,Office Supplies,Calculator,3,0.05,37.15,3.15
+182,2025-03-20,East,Technology,Monitor,6,0.05,1998.76,486.91
+183,2025-05-09,South,Office Supplies,Calculator,5,0.05,88.1,17.49
+184,2025-10-31,South,Technology,Printer,10,0.1,6909.53,284.96
+185,2025-01-24,East,Office Supplies,Pen Set,10,0.15,1138.19,150.84
+186,2025-11-25,East,Furniture,Desk,7,0.1,3193.72,403.8
+187,2025-08-26,South,Furniture,Cabinet,3,0.1,750.54,83.3
+188,2025-07-24,South,Furniture,Cabinet,9,0.0,3322.92,447.07
+189,2025-02-19,North,Furniture,Table,10,0.15,5240.17,442.98
+190,2025-10-23,East,Technology,Monitor,8,0.2,2893.6,28.39
+191,2025-07-21,West,Technology,Monitor,10,0.1,907.86,200.12
+192,2025-12-11,West,Furniture,Cabinet,1,0.0,627.12,155.56
+193,2025-07-07,North,Furniture,Chair,10,0.2,3383.99,341.57
+194,2025-10-09,East,Office Supplies,Calculator,2,0.05,228.49,30.18
+195,2025-07-07,South,Technology,Printer,9,0.15,3672.5,314.99
+196,2025-08-31,West,Technology,Printer,9,0.05,2868.45,790.07
+197,2025-06-03,East,Office Supplies,Calculator,9,0.15,943.12,88.22
+198,2025-12-11,North,Furniture,Cabinet,5,0.0,1223.14,359.42
+199,2025-10-24,South,Office Supplies,Notebook,10,0.15,806.32,159.29
+200,2025-03-17,South,Technology,Printer,2,0.05,144.22,30.2
+201,2025-07-30,West,Office Supplies,Notebook,3,0.2,242.45,25.6
+202,2025-06-10,South,Furniture,Cabinet,6,0.2,2681.44,352.68
+203,2025-12-21,East,Office Supplies,Stapler,4,0.05,537.76,147.13
+204,2025-05-28,South,Office Supplies,Stapler,6,0.15,613.7,44.59
+205,2025-03-04,West,Furniture,Bookshelf,3,0.1,1815.2,432.53
+206,2025-12-02,East,Office Supplies,Stapler,4,0.05,328.67,38.54
+207,2025-02-25,South,Technology,Laptop,9,0.05,5094.72,1096.99
+208,2025-02-21,South,Technology,Printer,3,0.15,1551.5,241.44
+209,2025-05-28,East,Furniture,Chair,2,0.2,860.78,-1.54
+210,2025-03-31,West,Technology,Laptop,7,0.15,1288.19,98.14
+211,2025-01-20,North,Furniture,Cabinet,10,0.0,2877.26,636.13
+212,2025-09-26,West,Technology,Printer,8,0.1,1598.12,217.28
+213,2025-05-12,South,Technology,Keyboard,5,0.2,2505.99,327.08
+214,2025-07-27,West,Office Supplies,File Folder,2,0.15,43.16,3.61
+215,2025-05-08,North,Furniture,Table,4,0.15,2283.11,391.63
+216,2025-01-06,East,Office Supplies,File Folder,4,0.0,112.64,26.01
+217,2025-12-27,East,Office Supplies,Notebook,5,0.1,109.65,7.53
+218,2025-11-07,East,Furniture,Cabinet,8,0.2,3787.99,529.09
+219,2025-11-02,North,Office Supplies,Stapler,9,0.1,113.03,17.57
+220,2025-09-16,South,Office Supplies,Calculator,3,0.05,62.29,6.4
+221,2025-10-26,West,Technology,Printer,8,0.0,3527.07,326.97
+222,2025-08-25,East,Office Supplies,Notebook,7,0.1,559.79,25.17
+223,2025-06-26,North,Office Supplies,Notebook,2,0.15,198.05,35.84
+224,2025-11-27,West,Furniture,Table,8,0.15,3422.39,448.83
+225,2025-12-01,East,Technology,Monitor,9,0.15,3857.34,51.16
+226,2025-01-12,East,Furniture,Cabinet,7,0.2,1245.39,30.05
+227,2025-04-07,North,Technology,Mouse,10,0.0,2621.6,467.21
+228,2025-12-11,North,Technology,Laptop,7,0.15,1528.23,38.08
+229,2025-09-15,East,Technology,Printer,6,0.2,2698.8,152.18
+230,2025-03-15,South,Furniture,Bookshelf,5,0.0,2234.17,264.81
+231,2025-12-14,West,Office Supplies,Stapler,1,0.1,107.05,11.25
+232,2025-08-02,West,Technology,Keyboard,7,0.05,4613.17,570.47
+233,2025-12-29,South,Furniture,Chair,9,0.15,3255.21,214.61
+234,2025-04-15,East,Office Supplies,Notebook,8,0.1,234.86,22.09
+235,2025-12-11,North,Technology,Monitor,10,0.2,1938.35,109.91
+236,2025-01-08,South,Technology,Laptop,8,0.05,4896.88,539.41
+237,2025-06-14,East,Furniture,Table,9,0.1,2454.14,337.5
+238,2025-08-29,East,Technology,Keyboard,6,0.15,501.84,8.06
+239,2025-10-11,West,Furniture,Desk,4,0.1,1559.77,243.54
+240,2025-12-17,East,Furniture,Table,8,0.15,3895.62,666.03
+241,2025-09-08,South,Office Supplies,Notebook,9,0.0,1112.48,100.87
+242,2025-01-04,West,Technology,Monitor,2,0.05,128.59,24.87
+243,2025-12-08,West,Office Supplies,Stapler,1,0.0,7.43,1.77
+244,2025-10-02,East,Technology,Printer,7,0.05,996.79,99.4
+245,2025-09-27,East,Furniture,Bookshelf,7,0.0,2322.16,691.66
+246,2025-04-26,East,Office Supplies,Notebook,1,0.0,74.02,16.29
+247,2025-12-26,South,Technology,Mouse,7,0.1,3372.51,509.91
+248,2025-01-22,South,Technology,Printer,8,0.1,713.61,166.16
+249,2025-10-16,North,Technology,Keyboard,1,0.05,525.45,76.26
+250,2025-02-09,East,Technology,Printer,4,0.2,2435.54,153.39
+251,2025-03-13,North,Office Supplies,File Folder,1,0.0,54.39,13.55
+252,2025-11-01,West,Furniture,Chair,5,0.15,1277.56,137.35
+253,2025-12-15,West,Technology,Printer,5,0.05,3130.3,670.1
+254,2025-11-21,South,Office Supplies,Stapler,6,0.1,268.37,30.64
+255,2025-05-19,North,Technology,Laptop,3,0.15,1114.42,20.37
+256,2025-07-01,North,Office Supplies,Calculator,6,0.15,601.7,103.47
+257,2025-10-14,South,Office Supplies,Calculator,3,0.15,111.99,5.0
+258,2025-03-27,West,Furniture,Table,5,0.15,1291.56,220.98
+259,2025-09-11,South,Furniture,Chair,3,0.1,878.39,104.16
+260,2025-06-18,West,Furniture,Table,10,0.05,4312.91,702.5
+261,2025-04-01,West,Furniture,Bookshelf,8,0.2,1805.12,294.04
+262,2025-07-06,North,Office Supplies,Pen Set,10,0.2,71.22,10.68
+263,2025-12-29,South,Furniture,Bookshelf,2,0.15,282.69,19.25
+264,2025-03-20,West,Furniture,Chair,8,0.2,2102.39,404.68
+265,2025-12-21,West,Office Supplies,Notebook,6,0.2,100.12,4.47
+266,2025-12-07,East,Technology,Printer,1,0.2,708.98,110.31
+267,2025-08-09,North,Technology,Laptop,5,0.05,2322.6,427.48
+268,2025-08-17,East,Furniture,Table,10,0.2,5588.61,307.35
+269,2025-02-13,North,Office Supplies,Pen Set,6,0.1,435.03,48.56
+270,2025-02-19,West,Office Supplies,Stapler,6,0.0,130.12,34.72
+271,2025-11-28,North,Office Supplies,Pen Set,4,0.2,275.77,55.39
+272,2025-04-29,West,Office Supplies,Pen Set,3,0.15,339.28,37.8
+273,2025-08-08,West,Technology,Monitor,4,0.1,2491.03,142.95
+274,2025-10-02,South,Furniture,Bookshelf,4,0.15,1685.84,379.32
+275,2025-06-10,West,Office Supplies,Stapler,10,0.0,945.18,244.82
+276,2025-12-28,East,Office Supplies,Calculator,2,0.05,41.72,5.83
+277,2025-03-14,West,Furniture,Cabinet,3,0.2,468.4,66.77
+278,2025-11-27,South,Office Supplies,Pen Set,8,0.1,506.85,23.72
+279,2025-07-03,North,Furniture,Desk,4,0.15,1337.46,218.18
+280,2025-08-01,West,Furniture,Desk,2,0.2,882.97,44.56
+281,2025-10-03,East,Technology,Mouse,10,0.15,4435.04,811.72
+282,2025-07-07,North,Office Supplies,Stapler,9,0.05,1071.83,238.8
+283,2025-06-02,North,Furniture,Bookshelf,6,0.0,4177.52,551.97
+284,2025-10-29,East,Office Supplies,Calculator,7,0.05,817.7,191.91
+285,2025-10-19,East,Office Supplies,File Folder,10,0.2,379.46,44.02
+286,2025-09-21,North,Technology,Mouse,1,0.1,709.49,63.8
+287,2025-12-31,East,Technology,Mouse,8,0.05,4142.28,650.08
+288,2025-11-21,North,Furniture,Cabinet,5,0.1,1721.64,389.37
+289,2025-02-17,West,Office Supplies,File Folder,2,0.2,199.36,19.7
+290,2025-06-15,East,Furniture,Cabinet,10,0.05,3618.64,751.45
+291,2025-01-25,North,Technology,Mouse,1,0.0,840.72,250.71
+292,2025-08-08,South,Office Supplies,Pen Set,5,0.05,88.04,12.04
+293,2025-02-12,East,Office Supplies,Pen Set,1,0.15,97.33,10.41
+294,2025-02-16,North,Technology,Monitor,8,0.0,1371.74,112.54
+295,2025-12-23,East,Technology,Mouse,3,0.15,304.71,10.68
+296,2025-06-10,East,Furniture,Desk,7,0.05,3323.84,603.02
+297,2025-11-09,South,Furniture,Bookshelf,4,0.05,1755.48,184.84
+298,2025-02-21,South,Technology,Printer,7,0.1,5475.51,525.28
+299,2025-02-13,South,Office Supplies,Calculator,10,0.2,71.12,12.54
+300,2025-06-04,South,Office Supplies,Calculator,9,0.05,110.4,28.16
